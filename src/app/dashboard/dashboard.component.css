@@ -1,0 +1,135 @@
+
+mat-toolbar{
+  background-color: lightseagreen;
+}
+
+.sidebar-container {
+position: absolute;
+top: 60px;
+bottom: 0;
+left: 0;
+right: 0;
+background:rgb(218, 215, 215);
+}
+mat-sidenav{
+width: 200px;
+padding: 20px;
+}
+.extra{
+  flex: 1 1 auto;
+}
+/* mat-sidenav-content{
+display: flex;
+justify-content:center;
+font-size: 24px;
+} */
+button span{
+margin: 10px;
+
+}
+.logo{
+ height: 40px;
+ width: 80px;
+ margin-left: 10px;
+}
+.profile{
+  background-color: white;
+  border-radius: 40px;
+  height: 45px;
+  width: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 10px;
+  color: black;
+}
+
+
+/* @import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+.container {
+  width: 100%;
+  height: 100vh;
+  background:white;
+  color:bla;
+  display: flex;
+  flex-direction: column;
+}
+
+.navbar {
+  width: 100%;
+  padding: 1rem;
+  background-color:rgb(160, 158, 158) ;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+.container .sidenav {
+  width: 260px;
+  height: 100vh;
+  overflow: hidden;
+  position: fixed;
+  padding: 32px 16px;
+  background-color:whitesmoke;
+  color: black;
+}
+
+.container .logo h2 {
+  font-size: 20px;
+  text-transform: uppercase;
+  text-align: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: 0.3s ease;
+}
+
+.sidenav .icon_items ul {
+  list-style: none;
+   margin-top: 32px; 
+  padding: 0 10px;
+}
+
+.sidenav .icon_items ul li {
+  cursor: pointer;
+  margin: 0px;
+  padding: 7px 0;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  transition: 0.5s ease;
+}
+
+.container{
+  background-color: rgb(221, 215, 221);
+}
+.sidenav .icon_items ul li:hover {
+  background: rgb(234, 152, 152);
+}
+
+.sidenav .icon_items ul li i {
+  font-size: 26px;
+  padding: 0 12px;
+}
+
+.sidenav .icon_items ul li a {
+  text-decoration: none;
+  color:rgb(227, 131, 131);
+  font-size: 17px;
+  padding-left: 18px;
+  transition: 0.3s ease;
+}
+.logo1{
+  height: 170px;
+  width: 170px;
+  border-radius: 50%;
+  padding: 1rem;
+} */

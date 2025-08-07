@@ -1,0 +1,43 @@
+<div class="container" >
+ 
+  <form [formGroup]="employeeForm" (ngSubmit)="onSubmit()">
+    <h5>Add Employee</h5>
+    
+    <div class="form-row">
+      <label for="name">First Name <span>*</span></label>
+      <input id="firstname" formControlName="firstname" type="text" />
+    </div>
+
+    <div class="form-row">
+      <label for="name">Last Name <span >*</span></label>
+      <input id="lastname" formControlName="lastname" type="text" />
+    </div>
+
+    <div class="form-row">
+      <label for="email">Email <span >*</span></label>
+      <input id="email" formControlName="email" type="email" />
+    </div>
+
+    <div class="form-row">
+      <label for="mobile_number">Mobile Number <span>*</span></label>
+      <input id="mobile_number" formControlName="mobile_number" type="text" />
+    </div>
+
+    <div class="form-row">
+      <label for="designation">Designation <span >*</span></label>
+      <select id="designation"  formControlName="designation">
+        <option *ngFor="let designation of designations" [value]="designation.name">{{ designation.name }}</option>
+      </select>
+    </div>
+
+    <div class="form-row">
+      <label for="department">Department <span >*</span></label>
+      <select  id="department" formControlName="department" >
+      <option *ngFor="let department of departments" [value]="department.name">{{ department.name }}</option>
+      </select>
+    </div>
+
+    <button type="submit" [disabled]="employeeForm.invalid">Submit</button>
+    
+  </form>
+</div>

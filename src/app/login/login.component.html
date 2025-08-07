@@ -1,0 +1,38 @@
+<section class="content">
+    <div class="container" id="container">
+        <div class="form-container sign-in">
+            <form [formGroup]="loginForm" (ngSubmit)="onlogin()">
+                <h4>WELCOME TO CRM</h4><br>
+               
+                <input type="email" placeholder="Email" formControlName="email">
+                <i class="bi bi-eye-slash-fill"></i>
+               
+                <div *ngIf="showErrors && email?.invalid && (email?.dirty || email?.touched)" class="alert">
+                    <small  *ngIf="email?.errors?.['required']">*email is required.</small>
+                    <small *ngIf="email?.errors?.['email']">*enter valid email address.</small>
+                </div>
+
+                <input type="password" formControlName="password"  placeholder="Password">
+            
+                <div *ngIf="showErrors && password?.invalid && (password?.dirty || password?.touched)" class="alert">
+                    <small *ngIf="password?.errors?.['required']">*password is required.</small>
+                    <small *ngIf="password?.errors?.['minlength']">*password above 8 characters.</small>
+                    <small *ngIf="password?.errors?.['maxlength']">*password is not more than 14 characters.</small>
+                </div>
+                <a href="#">Forget Your Password?</a>
+                <button type="submit" class="btn" >Login</button>
+            
+            </form>
+        </div>
+        <div class="toggle-container">
+            <div class="toggle">
+                <div class="toggle-panel toggle-right">
+                  <img class="card"  src="https://www.shutterstock.com/image-vector/crm-letter-logo-design-on-600nw-2206999995.jpg" alt="">
+                   
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+</section>

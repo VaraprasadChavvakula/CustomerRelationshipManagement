@@ -1,0 +1,37 @@
+.container {
+  margin: 20px;
+  width: 100%;
+  
+ 
+  
+}
+mat-form-field{
+  width: 100%;
+}
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  
+}
+.reg{
+  background-color: black;
+  color: white;
+  
+}
+
+.regg{
+  text-align: center;
+}
+.mat{
+  width: 110%;
+}
+
+/* .grid-item {
+  width: 100%;
+  
+} */
+
+/* .full-width {
+  grid-column: span 2;
+} */

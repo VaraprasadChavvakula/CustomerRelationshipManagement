@@ -1,0 +1,131 @@
+<mat-toolbar >
+    <button mat-icon-button (click)="nav.toggle()"><mat-icon>menu</mat-icon> </button>
+    <span ><img src="https://www.clutch.com/wp-content/uploads/2018/05/CRM-Mag-Logo.png" class="logo"></span>
+   <div class="extra"></div>
+    <mat-icon class="profile">search</mat-icon>
+    <mat-icon class="profile">notifications</mat-icon>
+   <mat-icon class="profile">person</mat-icon>
+    
+    
+  
+</mat-toolbar>
+<mat-sidenav-container class="sidebar-container">
+
+    <mat-sidenav opened #nav mode="side">
+        <a [routerLink]="['/dashboard']" >
+            
+            <button mat-button>
+                <mat-icon>home</mat-icon>
+                <span>Dashboard</span>
+            </button>
+            
+        </a>
+       <a [routerLink]="['employeeslist']">
+            <button mat-button>
+                <mat-icon>person</mat-icon>
+                <span>Employees</span>
+            </button>
+        </a>
+        <a [routerLink]="['/login']">
+            <button mat-button>
+                <mat-icon>logout</mat-icon>
+                <span>Logout</span>
+            </button>
+        </a>
+    </mat-sidenav>
+   <mat-sidenav-content>
+       <router-outlet></router-outlet>
+    </mat-sidenav-content>
+  </mat-sidenav-container>
+
+
+
+
+
+
+
+
+
+
+<!-- <div class="container">
+
+    <div class="navbar">
+        <h6>CRM ADMIN</h6>
+        <a href="/addemployee" class="add-employee">Add Employee</a>
+    </div>
+    <div class="sidenav">
+
+        <div class="icon_items">
+          <img src="https://www.shutterstock.com/image-vector/crm-letter-logo-design-on-600nw-2206999995.jpg" alt="logo"  class="logo1">
+            <ul class="center">
+                <li>
+                    <i class='bx bxs-home'></i>
+                    <a routerLink="/dashbaord">Dashboard</a>
+                </li>
+                <li>
+                    <i class='bx bxs-user-circle'></i>
+                    <a routerLink="/employeeslist">Employees</a>
+                </li>
+               
+                <li>
+                    <i class='bx bx-log-in'></i>
+                    <a routerLink="/login">Log out</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</div> -->
+
+
+ <!-- <li>
+                    <i class='bx bxs-message-dots'></i>
+                    <a href="#">Transaction</a>
+                </li>
+                <li>
+                    <i class='bx bxs-bar-chart-alt-2'></i>
+                    <a href="#">Sales</a>
+                </li>
+                <li>
+                    <i class='bx bxs-shopping-bag'></i>
+                    <a href="#">Task</a>
+                </li>
+                <li>
+                    <i class='bx bxs-bell'></i>
+                    <a href="#">Accounting</a>
+                </li>
+                <li>
+                    <i class='bx bxs-group'></i>
+                    <a href="#">Report</a>
+                </li>
+                <li>
+                    <i class='bx bxs-help-circle'></i>
+                    <a href="#">Addendence</a>
+                </li>
+                <li>
+                    <i class='bx bxs-cog'></i>
+                    <a href="#">Recruitment</a>
+                </li>
+                <li>
+                    <i class='bx bx-log-in'></i>
+                    <a href="#">Payroll</a>
+                </li>
+                <li>
+                    <i class='bx bx-log-in'></i>
+                    <a href="#">Stock</a>
+                </li>
+                <li>
+                    <i class='bx bx-log-in'></i>
+                    <a href="#">Tickets</a>
+                </li>
+                <li>
+                    <i class='bx bx-log-in'></i>
+                    <a href="#">Utilities</a>
+                </li>
+                <li>
+                    <i class='bx bx-log-in'></i>
+                    <a href="#">charts</a>
+                </li>
+                <li>
+                    <i class='bx bx-log-in'></i>
+                    <a href="#">Icons</a>
+                </li> -->
